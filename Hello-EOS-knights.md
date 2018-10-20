@@ -95,6 +95,7 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 
 ### 4.3 키 페어 저장
 계정명과 계정 생성에 사용된 private key를 입력합니다. private key를 입력하면 public key는 자동 완성됩니다.
+
 | 스캐터 키페어 저장 | 
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%8A%A4%EC%BA%90%ED%84%B0_%ED%82%A4%ED%8E%98%EC%96%B4.PNG" /> |
@@ -146,7 +147,8 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%EC%BA%90%EB%A6%AD%ED%84%B0%EC%83%9D%EC%84%B1_%EC%8B%A4%ED%8C%A8.PNG" /> |
 
 ### 5.3 좀 더 스테이킹 해보자
-가이드 문구에는 CPU에 0.3초 이상 스테이킹을 하라고 하지만, 이러면 CPU에만 10 EOS 가량을 넣어야 합니다... (6만원)<br />
+가이드 문구에는 CPU에 0.3초 이상 스테이킹을 하라고 권장합니다만..<br />
+이러면 CPU에만 10 EOS 가량을 넣어야 합니다... (6만원)<br />
 한 번 스테이킹한 EOS를 언스테이킹 하는데에는 3일 가량의 시간이 소요됩니다.
 
 * 인게임에서 간단히 스테이킹 가능
