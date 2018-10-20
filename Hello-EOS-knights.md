@@ -50,7 +50,8 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 
 
 ## 2. 업비트를 통해 EOS 구매
-이오스 나이츠를 플레이 하기 위해서는 이오스 코인이 필요합니다. 코인을 사려면 거래소 만한게 없죠!
+이오스 나이츠를 플레이 하기 위해서는 이오스 코인이 필요합니다. <br />
+코인을 사려면 거래소로 가야죠
 
 ### 2.1 업비트에서 코인 송금
 거래소에서 적당히 구매해서 내 계정(지갑)으로 송금합니다.
@@ -163,6 +164,8 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%EC%BA%90%EB%A6%AD%ED%84%B0%EC%83%9D%EC%84%B1_%EC%A2%80%EB%8D%94%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC2.PNG" /> |
 
 
-### 즐기세요
+## 6. 즐기세요
 캐릭터들을 구매하면 화면 상단에서 자동 전투를 하고 있는 모습을 볼 수 있습니다.<br />
 게임에 대한 공략은 구글링 통해 습득해보세요. 그럼, 즐기세요~
+
+* 간단한 이오스 나이츠 공략 http://sandp-family.tistory.com/60
