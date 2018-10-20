@@ -172,4 +172,4 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 
 | 부자되세요! | 
 | --- | 
-| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%EC%BA%90%EB%A6%AD%ED%84%B0%EC%83%9D%EC%84%B1_%EC%A7%84%ED%96%89.PNG" /> |
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%ED%94%8C%EB%A0%88%EC%9D%B4.PNG" /> |
