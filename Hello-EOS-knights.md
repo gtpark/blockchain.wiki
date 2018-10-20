@@ -1,10 +1,14 @@
 # EOS Knights 플레이
+
 > 높고 험난한 이오스 나이츠 플레이 도전기
 
 > 사람들이 이오스 나이츠에 열광하는 이유는 EOS 코인을 통해 캐릭터가 성장하고 더 나은 아이템을 획득할 수 있으며, 이러한 아이템을 되팔아 EOS 코인을 다시 획득할 수 있다는 점에 있다. 이는 마치 게임 리니지를 연상하게 만드는데, 게임 내 재화 혹은 아이템이 곧 실물경제의 가치로 이어진다는 점에서 맥을 함께 한다고 본다. 온라인의 가치가 오프라인으로 연결되는 것이다.
 
+
+
 이오스 나이츠는 성공적인 DApp 중 하나입니다. 이오스 나이츠를 플레이 해보는 것이 최근 블록체인 생태계와 DApp를 이해하는데 큰 도움이 될 것이라 생각합니다. 그러나 이오스 나이츠를 플레이해보는 것은 만만치 않으며 몇 차례 좌절을 맛보았습니다. 이 글을 읽는 분들은 저의 좌절을 겪지 않길 바라는 마음에 이오스 나이츠 플레이 과정을 간단히 정리해봅니다.
 
+<img width="300px" src="https://eosknights.io/img/demo-screen-1.jpg" />
 
 ## 1. EOS 계정 생성
 > 이오스는 계정 생성 비용이 발생하고 거래 당 수수료가 발생하지 않습니다.<br />
@@ -15,7 +19,7 @@
 * http://create-eos-account-for.me (이니시스, 페이팔 결제)
 * https://zeos.co (비트코인, 이더리움, 비트코인 캐시로 결제)
 
-### 이오스 계정 생성
+### 1.1 create-eos-account-for.me 사이트를 통한 계정 생성
 http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 
 * 계정 명은 반드시 12자리. 영문 소문자와 숫자 1~5로만 구성 가능
@@ -23,37 +27,64 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 * **반드시 생성된 공개키와 개인키를 어딘 가에 잘 저장해야 함**
 * 생성된 **공개키**를 이오스 계정 생성 폼에 입력 (Owner와 Active 모두 동일하게)
 
+| 이오스 계정 생성 |
+| --- |
+| ![이오스 계정생성](https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4_%EA%B3%84%EC%A0%95%EC%83%9D%EC%84%B1.PNG) |
 
-### 내 EOS 계정 확인
+| 이오스 키 생성 | 
+| --- | 
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4_%ED%82%A4%EC%83%9D%EC%84%B1.PNG" width="600px" /> |
+
+
+### 1.2 내 EOS 계정 확인
 이오스 계정이 잘 생성되고 나면 아래 사이트를 통해 내 계정의 상태를 확인할 수 있습니다.
 
 * https://eosflare.io
-* 처음 계정을 생성하면 Total balance가 0.2 EOS
-* 전액이 Staked EOS 로 할당되어 있어(이오스 자원 사용을 위한) 임의로 사용할 수 없는 상태
-* Staking 설명은 다른 글 참조 https://steemit.com/kr/@quick94sm/eos-staking
+* 처음 계정 시 Total balance가 0.2 EOS
+* 전액 Staked EOS 로 할당되어 있어(이오스 자원 사용을 위한) 가용 EOS 코인이 없는 상태
 
-## 업비트를 통해 EOS 구매
-이오스 나이츠를 플레이 하기 위해서는 이오스 코인이 필요합니다. 다른 암호화폐 거래소도 크게 다르지 않겠죠?
+| 이오스 계정조회 | 
+| --- | 
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%ED%94%8C%EB%A0%88%EC%96%B4_%EA%B3%84%EC%A0%95%EC%A1%B0%ED%9A%8C1.PNG" /><br /><img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%ED%94%8C%EB%A0%88%EC%96%B4_%EA%B3%84%EC%A0%95%EC%A1%B0%ED%9A%8C2.PNG" /> |
 
+
+
+## 2. 업비트를 통해 EOS 구매
+이오스 나이츠를 플레이 하기 위해서는 이오스 코인이 필요합니다. 코인을 사려면 거래소 만한게 없죠!
+
+### 2.1 업비트에서 코인 송금
 거래소에서 적당히 구매해서 내 계정(지갑)으로 송금합니다.
 
-약간의 시간이 소요된 뒤 내 계정에 EOS가 들어왔는지 확인해봅니다.
+| 업비트 코인 송금 | 
+| --- | 
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%97%85%EB%B9%84%ED%8A%B8_%EC%B6%9C%EA%B8%88.PNG" /> |
+
+### 2.2 송금 확인
+약간의 시간이 소요된 뒤 위에서 들어갔던 이오스플레어를 통해 내 계정에 EOS가 들어왔는지 확인해봅니다.
+
 * https://eosflare.io
 
 
-## Scatter 설치
+## 3. Scatter 설치
 이오스 나이츠를 크롬 브라우저에서 플레이 하기 위해서는 스캐터라는 플러그인이 필요합니다.
 
 * 크롬 웹스토어 https://chrome.google.com/webstore/category/extensions?hl=ko
 * scatter 검색 후 설치
 
+| 스캐터 설치 | 
+| --- | 
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%ED%81%AC%EB%A1%AC%EC%9B%B9%EC%8A%A4%ED%86%A0%EC%96%B4_%EC%8A%A4%EC%BA%90%ED%84%B0.PNG" width="600px" /> |
 
-## Scatter에 EOS 계정 연동
-설치된 스캐터 플러그인에 이오스 계정을 연동합니다.
+## 4. Scatter에 EOS 계정 연동
+설치된 스캐터 플러그인에 이오스 계정을 연동합니다. 아래 영상을 보시는 것도 좋습니다.
 * https://www.youtube.com/watch?v=3mnOMV6hwwo
 
-### 스캐터 패스워드 입력
+### 4.1 스캐터 패스워드 입력
 플러그인용 패스워드를 새롭게 입력합니다.
+
+| 스캐터 패스워드 | 
+| --- | 
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%8A%A4%EC%BA%90%ED%84%B0_%EC%83%9D%EC%84%B1.PNG" /> |
 
 ### 패스워드 분실에 대비한 단어 사전 저장
 
