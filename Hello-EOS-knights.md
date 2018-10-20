@@ -169,3 +169,7 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 게임에 대한 공략은 구글링 통해 습득해보세요. 그럼, 즐기세요~
 
 * 간단한 이오스 나이츠 공략 http://sandp-family.tistory.com/60
+
+| 부자되세요! | 
+| --- | 
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%EC%BA%90%EB%A6%AD%ED%84%B0%EC%83%9D%EC%84%B1_%EC%A7%84%ED%96%89.PNG" /> |
