@@ -29,11 +29,11 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 
 | 이오스 계정 생성 |
 | --- |
-| ![이오스 계정생성](https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4_%EA%B3%84%EC%A0%95%EC%83%9D%EC%84%B1.PNG) |
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4_%EA%B3%84%EC%A0%95%EC%83%9D%EC%84%B1.PNG" width="500px" /> |
 
 | 이오스 키 생성 | 
 | --- | 
-| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4_%ED%82%A4%EC%83%9D%EC%84%B1.PNG" width="600px" /> |
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4_%ED%82%A4%EC%83%9D%EC%84%B1.PNG" width="500px" /> |
 
 
 ### 1.2 내 EOS 계정 확인
@@ -45,7 +45,7 @@ http://create-eos-account-for.me 을 통해 계정을 생성합니다.
 
 | 이오스 계정조회 | 
 | --- | 
-| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%ED%94%8C%EB%A0%88%EC%96%B4_%EA%B3%84%EC%A0%95%EC%A1%B0%ED%9A%8C1.PNG" /><br /><img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%ED%94%8C%EB%A0%88%EC%96%B4_%EA%B3%84%EC%A0%95%EC%A1%B0%ED%9A%8C2.PNG" /> |
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%ED%94%8C%EB%A0%88%EC%96%B4_%EA%B3%84%EC%A0%95%EC%A1%B0%ED%9A%8C1.PNG" width="500px" /><br /><img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%ED%94%8C%EB%A0%88%EC%96%B4_%EA%B3%84%EC%A0%95%EC%A1%B0%ED%9A%8C2.PNG" width="500px" /> |
 
 
 
