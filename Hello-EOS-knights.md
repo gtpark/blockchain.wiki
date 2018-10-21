@@ -19,6 +19,8 @@
 * http://create-eos-account-for.me (이니시스, 페이팔 결제)
 * https://zeos.co (비트코인, 이더리움, 비트코인 캐시로 결제)
 
+<br />
+
 ### 1.1 create-eos-account-for.me 사이트를 통한 계정 생성
 여기서는 http://create-eos-account-for.me 을 통해 계정을 생성하겠습니다.
 
@@ -35,6 +37,7 @@
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4_%ED%82%A4%EC%83%9D%EC%84%B1.PNG" width="500px" /> |
 
+<br />
 
 ### 1.2 내 EOS 계정 확인
 이오스 계정이 잘 생성되고 나면 아래 사이트를 통해 내 계정의 상태를 확인할 수 있습니다.
@@ -47,11 +50,13 @@
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%ED%94%8C%EB%A0%88%EC%96%B4_%EA%B3%84%EC%A0%95%EC%A1%B0%ED%9A%8C1.PNG" width="500px" /><br /><img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%ED%94%8C%EB%A0%88%EC%96%B4_%EA%B3%84%EC%A0%95%EC%A1%B0%ED%9A%8C2.PNG" width="500px" /> |
 
-
+<br />
 
 ## 2. 업비트를 통해 EOS 구매
 이오스 나이츠를 플레이 하기 위해서는 이오스 코인이 필요합니다. <br />
 코인을 사려면 거래소로 가야죠
+
+<br />
 
 ### 2.1 업비트에서 코인 송금
 거래소에서 적당히 구매해서 내 계정(지갑)으로 송금합니다.
@@ -60,11 +65,14 @@
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%97%85%EB%B9%84%ED%8A%B8_%EC%B6%9C%EA%B8%88.PNG" /> |
 
+<br />
+
 ### 2.2 송금 확인
 약간의 시간이 소요된 뒤 위에서 들어갔던 이오스플레어를 통해 내 계정에 EOS가 들어왔는지 확인해봅니다.
 
 * https://eosflare.io
 
+<br />
 
 ## 3. Scatter 설치
 이오스 나이츠를 크롬 브라우저에서 플레이 하기 위해서는 스캐터라는 플러그인이 필요합니다.
@@ -76,9 +84,13 @@
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%ED%81%AC%EB%A1%AC%EC%9B%B9%EC%8A%A4%ED%86%A0%EC%96%B4_%EC%8A%A4%EC%BA%90%ED%84%B0.PNG" width="600px" /> |
 
+<br />
+
 ## 4. Scatter에 EOS 계정 연동
 설치된 스캐터 플러그인에 이오스 계정을 연동합니다. 아래 영상을 보시는 것도 좋습니다.
 * https://www.youtube.com/watch?v=3mnOMV6hwwo
+
+<br />
 
 ### 4.1 스캐터 패스워드 입력
 크롬 플러그인에서 스캐터를 실행합니다. 스캐터 화면이 뜨면 패스워드를 새롭게 입력합니다.
@@ -87,12 +99,16 @@
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%8A%A4%EC%BA%90%ED%84%B0_%EC%83%9D%EC%84%B1.PNG" /> |
 
+<br />
+
 ### 4.2 패스워드 분실에 대비한 단어 사전 저장
 패스워드 분실에 대비해 단어 사전을 저장합니다.
 
 | 스캐터 패스워드 분실대비 단어사전 | 
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%8A%A4%EC%BA%90%ED%84%B0_%ED%8C%A8%EC%8A%A4%EC%9B%8C%EB%93%9C%EB%B6%84%EC%8B%A4_%EB%8B%A8%EC%96%B4%EC%82%AC%EC%A0%84.PNG" /> |
+
+<br />
 
 ### 4.3 키 페어 저장
 계정명과 계정 생성에 사용된 private key를 입력합니다. private key를 입력하면 public key는 자동 완성됩니다.
@@ -101,10 +117,14 @@
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%8A%A4%EC%BA%90%ED%84%B0_%ED%82%A4%ED%8E%98%EC%96%B4.PNG" /> |
 
+<br />
+
 ### 4.4 언어설정 > 한국어
 한국어 만한게 없습니다. 스캐터는 한국어를 지원합니다.
 
 * 톱니바퀴 설정 버튼 > Language > 한국어
+
+<br />
 
 ### 4.5 EOS 잔액확인
 이제 이오스 플레어가 아니라 스캐터에서도 잔액을 확인할 수 있습니다.
@@ -114,6 +134,8 @@
 | 스캐터 키페어 저장 | 
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%8A%A4%EC%BA%90%ED%84%B0_%EC%9E%94%EC%95%A1%ED%99%95%EC%9D%B8.PNG" /> |
+
+<br />
 
 ## 5. 이오스 나이츠 플레이
 준비가 끝났습니다. 드디어 이오스 나이츠를 플레이할 수 있습니다.
@@ -128,9 +150,12 @@
 
 > 미처 스크린샷을 찍지 못했는데, 중간에 인증관련 부분이 뜰 수 있습니다. 
 
+<br />
+
 ### 5.1 직업 선택
 기사, 아처, 마법사가 있으며 고용 비용은 최초 0.1 EOS, 이후 0.2, 0.4 EOS가 소모됩니다.
 
+<br />
 
 ### 5.2 Hello Stake?!
 이오스 게임을 플레이 하는 과정에서 이오스 체인의 자원을 사용하게 됩니다.<br />
@@ -147,13 +172,15 @@
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%EC%BA%90%EB%A6%AD%ED%84%B0%EC%83%9D%EC%84%B1_%EC%8B%A4%ED%8C%A8.PNG" /> |
 
+<br />
+
 ### 5.3 좀 더 스테이킹 해보자
 가이드 문구에는 CPU에 0.3초 이상 스테이킹을 하라고 권장합니다만..<br />
 이러면 CPU에만 10 EOS 가량을 넣어야 합니다... (6만원)<br />
 한 번 스테이킹한 EOS를 언스테이킹 하는데에는 3일 가량의 시간이 소요됩니다.
 
 * 인게임에서 간단히 스테이킹 가능
-* 본인의 경우 0.5 EOS 정도 CPU에 할당하니 꽤 할만함
+* 본인의 경우 0.5 EOS 정도 CPU에 할당하니 할만함 -> 착각. 현재 5 EOS 스테이킹 중
 
 | 캐릭터 생성을 위해 좀 더 스테이킹 하세요 | 
 | --- | 
@@ -162,6 +189,8 @@
 | 스테이킹 | 
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%EC%BA%90%EB%A6%AD%ED%84%B0%EC%83%9D%EC%84%B1_%EC%A2%80%EB%8D%94%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC2.PNG" /> |
+
+<br />
 
 
 ## 6. 즐기세요
@@ -173,3 +202,10 @@
 | 부자되세요! | 
 | --- | 
 | <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%ED%94%8C%EB%A0%88%EC%9D%B4.PNG" /> |
+
+<br />
+
+## 7. 수익모델
+* 캐릭터 생성 시 비용 지불 (0.1, 0.2, 0.4 EOS)
+* 인게임 머니 '매직 워터' 구매 시 비용 지불 (0.2 ~ 3.2 EOS)
+* 아이템 거래 수수료 지불 (거래 대금의 3% 판매자 부담)
