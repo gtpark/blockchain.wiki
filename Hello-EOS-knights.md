@@ -20,7 +20,7 @@
 * https://zeos.co (비트코인, 이더리움, 비트코인 캐시로 결제)
 
 ### 1.1 create-eos-account-for.me 사이트를 통한 계정 생성
-http://create-eos-account-for.me 을 통해 계정을 생성합니다.
+여기서는 http://create-eos-account-for.me 을 통해 계정을 생성하겠습니다.
 
 * 계정 명은 반드시 12자리. 영문 소문자와 숫자 1~5로만 구성 가능
 * 공개키를 가지고 있지 않습니까? 를 눌러 EOS Key 생성
