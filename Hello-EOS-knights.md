@@ -219,3 +219,7 @@
 * 캐릭터 생성 시 비용 지불 (0.1, 0.2, 0.4 EOS)
 * 인게임 머니 '매직 워터' 구매 시 비용 지불 (0.2 ~ 3.2 EOS)
 * 아이템 거래 수수료 지불 (거래 대금의 3% 판매자 부담)
+
+
+## Reference
+* 이오스 나이츠 공식 Github https://github.com/bada-studio/knights_support/wiki/FAQ_ko
