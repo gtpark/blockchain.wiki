@@ -8,7 +8,7 @@
 
 ### 알트코인 Alt coin
 * 비트코인 이후의 모든 암호화폐를 통칭하는 단어
-. Alternative coin
+* Alternative coin
 
 ### 하드 포크 Hard fork
 * 기존 체인과 호환되지 않는 새로운 룰, 방식으로의 변경
@@ -17,5 +17,5 @@
 ![hard fork](https://bitcoin.org/img/dev/en-hard-fork.svg)
 
 ### 소프트 포크 soft fork
-* 블록체인 프로토콜의 변경에 따라 노드 소프트웨어의 업그레이드가 필요하지 않은 소규모 업데이트
+* 블록체인 프로토콜의 변경에 따라 노드 소프트웨어 업데이트가 필요하지 않은 소규모 변경
 * 하드포크와의 핵심적인 차이는 기존 체인과 호환이 된다는 점
