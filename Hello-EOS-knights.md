@@ -217,15 +217,17 @@
 <br />
 
 ## 6. ~~사채시장~~ 친타이를 통한 EOS 임대
-> 친타이는 개인간 EOS 임대를 지원하는 Dapp입니다.<br />
-> 대부분의  사용자는 50 ~ 100 EOS (약 30~60만원) 정도만 스테이킹하면 원할히 게임을 할 수 있습니다.<br />
-> 하지만 게임을 플레이 하기 위해 이정도의 EOS를 산다는 것은 꽤나 부담스러운 일입니다.<br />
-> EOS의 떡락을 걱정하며 대량의 EOS를 Staking하는 것보다 임대를 하는게 더 나은 선택이 될 수 있습니다.<br />
-> EOS 생태계에 따른 새로운 서비스 친타이를 만나보시죠.
+친타이는 개인 간 EOS 임대-임차 거래를 지원하는 Dapp입니다.
+
+> 대부분의 사용자는 50 ~ 100 EOS 정도 스테이킹을 하면 게임을 원할히 할 수 있습니다.
+> 하지만 게임 플레이를 위해 약 30~60만원 정도의 EOS를 구매한는 것은 꽤 부담스러운 일입니다.
+> 대량의 EOS를 스테이킹하고 EOS 떡락을 걱정하는 것보다 약간의 비용을 내고 임대를 하는게 더 나은 선택이 될 수 있습니다.
+> 한달 쯤 플레이하고 나니 EOS 나이츠는 지겨워졌는데 EOS는 30% 정도 폭락할 수도 있으니까요. (실제로 일어난 일)<br />
+> 그럼, EOS 생태계에서 탄생한 EOS 임대 서비스 친타이를 만나보시죠.
 
 | 친타이 사용법 간단 요약| 
 | --- | 
-| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%9D%B4%EC%98%A4%EC%8A%A4%EB%82%98%EC%9D%B4%EC%B8%A0_%EC%BA%90%EB%A6%AD%ED%84%B0%EC%83%9D%EC%84%B1_%EC%A2%80%EB%8D%94%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%81%AC2.PNG" /> |
+| <img src="https://github.com/gtpark/blockchain/blob/master/images/%EC%B9%9C%ED%83%80%EC%9D%B4_%EC%82%AC%EC%9A%A9%EB%B2%95.PNG" /> |
 
 ### 6.0 친타이 접속
 * https://eos.chintai.io
